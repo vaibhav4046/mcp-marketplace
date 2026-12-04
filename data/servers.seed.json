@@ -1351,7 +1351,79 @@
       "license": "MIT",
       "source": "manual",
       "addedAt": "2025-03-08T00:00:00Z",
-      "lastUpdated": "2026-04-03T00:00:00Z"
+      "lastUpdated": "2026-04-03T00:00:00Z",
+    {
+      "slug": "badgebeacon",
+      "name": "BadgeBeacon",
+      "tagline": "Verify certificates, validate Open Badges, and issue Ed25519-signed digital credentials.",
+      "description": "BadgeBeacon lets training providers, bootcamps and associations issue verifiable digital certificates that employers and the public can check online in seconds. Certificates carry live status — valid, expired or revoked — and are backed by Open Badges 3.0 and W3C Verifiable Credentials with Ed25519 signatures.",
+      "author": "BadgeBeacon Team",
+      "authorGithub": "Nineeee1223rr",
+      "repo": "https://github.com/Nineeee1223rr/badgebeacon-agent-kit",
+      "homepage": "https://badgebeacon.com",
+      "runtime": "node",
+      "transports": [
+        "http",
+        "stdio"
+      ],
+      "categories": [
+        "productivity",
+        "security"
+      ],
+      "tags": [
+        "certificates",
+        "credentials",
+        "open-badges",
+        "verifiable-credentials",
+        "ed25519",
+        "education"
+      ],
+      "install": {
+        "claudeDesktop": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "@badgebeacon/mcp"
+          ],
+          "env": {
+            "BADGEBEACON_API_KEY": "<YOUR_BADGEBEACON_API_KEY>"
+          }
+        },
+        "claudeCode": "claude mcp add --transport http badgebeacon https://api.badgebeacon.com/api/mcp --header \"X-API-Key: <YOUR_BADGEBEACON_API_KEY>\"",
+        "cli": "npx -y @badgebeacon/mcp"
+      },
+      "tools": [
+        {
+          "name": "verify_certificate",
+          "description": "Verify a certificate's live status (valid, expired, revoked) and Ed25519 signature."
+        },
+        {
+          "name": "validate_open_badge",
+          "description": "Validate an Open Badges 2.0 or 3.0 credential."
+        },
+        {
+          "name": "list_templates",
+          "description": "List certificate templates for your organization."
+        },
+        {
+          "name": "list_certificates",
+          "description": "List certificates issued by your organization."
+        },
+        {
+          "name": "issue_certificate",
+          "description": "Issue an Ed25519-signed verifiable digital certificate."
+        },
+        {
+          "name": "revoke_certificate",
+          "description": "Revoke a previously issued certificate."
+        }
+      ],
+      "verified": false,
+      "authRequired": true,
+      "license": "MIT",
+      "source": "manual",
+      "addedAt": "2026-12-04T00:00:00Z",
+      "lastUpdated": "2026-12-04T00:00:00Z"
     }
   ]
 }
