@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-10T21:41:36.980Z",
-  "totalCount": 800,
+  "totalCount": 801,
   "servers": [
     {
       "slug": "aws-kb-retrieval",
@@ -486,6 +486,40 @@
       "authRequired": true,
       "license": "MIT",
       "lastUpdated": "2026-04-10T00:00:00Z"
+    },
+    {
+      "slug": "linkedcamp-mcp",
+      "name": "LinkedCamp MCP",
+      "tagline": "LinkedIn and email outreach from your AI assistant: build campaigns, triage replies, pull reports.",
+      "description": "LinkedCamp's hosted MCP server connects ChatGPT, Claude, Cursor and any Streamable HTTP MCP client to your LinkedCamp workspace. Ask in plain language to build LinkedIn and email campaigns, write and edit sequences, import and manage leads, triage the unified inbox, check reply and acceptance rates, and pull reports.\n\nIt exposes 133 tools in 15 groups (campaigns, flows and sequences, leads, sending accounts, unified inbox, analytics, library, personas, AI agents, content, CRM and follow-up, automations, account settings and sub-accounts), plus 5 guided prompts and 3 reference resources.\n\nEndpoint: `https://mcp.linkedcamp.com/mcp` (Streamable HTTP). Auth: OAuth 2.1 + PKCE, or an API key. Requires a LinkedCamp plan with API access (Pro or Agency).\n\nDocs: https://docs.linkedcamp.com/mcp/overview",
+      "author": "LinkedCamp",
+      "authorGithub": "LinkedCamp",
+      "repo": "https://github.com/LinkedCamp/linkedcamp-mcp",
+      "homepage": "https://www.linkedcamp.com/mcp",
+      "runtime": "unknown",
+      "transports": [
+        "http"
+      ],
+      "categories": [
+        "productivity",
+        "messaging"
+      ],
+      "tags": [
+        "linkedin",
+        "outreach",
+        "sales",
+        "crm",
+        "lead-generation",
+        "remote"
+      ],
+      "install": {
+        "claudeCode": "claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp",
+        "cli": "# Remote server: point your MCP client at https://mcp.linkedcamp.com/mcp (see https://github.com/LinkedCamp/linkedcamp-mcp#readme)."
+      },
+      "authRequired": true,
+      "license": "MIT",
+      "source": "community",
+      "logo": "https://www.linkedcamp.com/mcp-icon-512.png"
     },
     {
       "slug": "modelcontextprotocol-servers-archived",
