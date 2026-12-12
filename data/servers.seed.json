@@ -1,48 +1,6 @@
 {
   "servers": [
     {
-      "slug": "lead-scorer",
-      "name": "Lead Scorer",
-      "tagline": "Qualify CRM contacts against a product’s criteria and prepare outreach drafts for review.",
-      "description": "The hosted Lead Scorer MCP server connects to the CRM through OAuth. An assistant can read the product catalog, list contacts awaiting qualification, and save company and contact scores against a product-specific rubric. CRM access is available on the free plan. Some enrichment operations consume credits.",
-      "author": "NYMPHAR.AI",
-      "authorGithub": "nymphar-ai",
-      "repo": "https://github.com/nymphar-ai/lead-scorer-plugin",
-      "homepage": "https://lead-scorer.com/mcp-server",
-      "runtime": "node",
-      "transports": [
-        "http"
-      ],
-      "categories": [
-        "productivity"
-      ],
-      "tags": [
-        "crm",
-        "lead-scoring",
-        "outreach"
-      ],
-      "install": {
-        "claudeCode": "claude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp"
-      },
-      "tools": [
-        {
-          "name": "list_products",
-          "description": "List products in the connected CRM."
-        },
-        {
-          "name": "get_lead_lists",
-          "description": "List the current account’s lead lists."
-        },
-        {
-          "name": "get_leads_pending_scoring",
-          "description": "Read unscored contacts and the active rubric for a product."
-        }
-      ],
-      "authRequired": true,
-      "license": "UNLICENSED",
-      "source": "community"
-    },
-    {
       "slug": "filesystem",
       "name": "Filesystem",
       "tagline": "Read, write, and search files on the local disk.",
@@ -745,6 +703,53 @@
       "source": "manual",
       "addedAt": "2025-03-10T00:00:00Z",
       "lastUpdated": "2026-04-15T00:00:00Z"
+    },
+    {
+      "slug": "lead-scorer",
+      "name": "Lead Scorer",
+      "tagline": "Run B2B marketing and sales from your AI agent.",
+      "description": "Lead Scorer connects your AI agent to a shared B2B marketing and sales workspace over OAuth. Monitor posts and comments, schedule approved LinkedIn content, qualify prospects, prepare outreach drafts, and track opportunities through close. Engagement watches are in pilot, and some enrichment tools use credits. The public repository also contains the Lead Scorer Outreach plugin with 32 reusable skills.",
+      "author": "NYMPHAR.AI",
+      "authorGithub": "nymphar-ai",
+      "repo": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "homepage": "https://lead-scorer.com/mcp-server",
+      "runtime": "node",
+      "transports": [
+        "http"
+      ],
+      "categories": [
+        "productivity",
+        "monitoring"
+      ],
+      "tags": [
+        "crm",
+        "marketing",
+        "sales",
+        "lead-scoring",
+        "outreach",
+        "linkedin",
+        "social-listening"
+      ],
+      "install": {
+        "claudeCode": "claude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp"
+      },
+      "tools": [
+        {
+          "name": "get_lead_lists",
+          "description": "List the current account’s lead lists."
+        },
+        {
+          "name": "list_engagement_watches",
+          "description": "List the current account’s engagement watches."
+        },
+        {
+          "name": "list_opportunities",
+          "description": "List sales opportunities in the connected workspace."
+        }
+      ],
+      "authRequired": true,
+      "license": "UNLICENSED",
+      "source": "community"
     },
     {
       "slug": "notion",
