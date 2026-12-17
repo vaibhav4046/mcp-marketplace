@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-17T12:08:55.613Z",
-  "totalCount": 800,
+  "totalCount": 801,
   "servers": [
     {
       "slug": "aws-kb-retrieval",
@@ -3814,6 +3814,91 @@
       "authRequired": false,
       "source": "glama",
       "addedAt": "2026-08-25T06:31:49.361Z"
+    },
+    {
+      "slug": "health-vietnam",
+      "name": "Health Vietnam",
+      "tagline": "Zero-auth Streamable HTTP MCP server for evidence-based health research, WHO Asia-Pacific clinical calculators, and 15-language Vietnamese medical directories.",
+      "description": "Evidence-based health guidance, medical knowledge-graph lookups, 37 stateless WHO Asia-Pacific clinical and nutrition calculators, and Vietnamese healthcare directory search across 15 languages (informational only, non-diagnostic). Backed by 5 installable CC BY 4.0 SKILL.md skills and 41 browser-private web tools.",
+      "author": "Health Vietnam",
+      "authorGithub": "healthvietnam",
+      "repo": "https://github.com/healthvietnam/healthvietnam.com",
+      "homepage": "https://healthvietnam.com",
+      "runtime": "unknown",
+      "transports": [
+        "http"
+      ],
+      "categories": [
+        "knowledge",
+        "research",
+        "search"
+      ],
+      "tags": [
+        "health",
+        "medical",
+        "nutrition",
+        "calculators",
+        "vietnam",
+        "remote-mcp"
+      ],
+      "install": {
+        "claudeCode": "claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp",
+        "cli": "npx skills add healthvietnam/healthvietnam.com"
+      },
+      "tools": [
+        {
+          "name": "search_medical_guides",
+          "description": "Search evidence-based clinical and wellness guides across supported languages."
+        },
+        {
+          "name": "get_medical_knowledge_graph",
+          "description": "Inspect structured condition, lab, and clinical concept relationships."
+        },
+        {
+          "name": "search_medical_hubs",
+          "description": "Discover Vietnamese and SEA healthcare hubs and clinical specialties."
+        },
+        {
+          "name": "list_health_topics",
+          "description": "List available clinical, preventive, and nutrition topic taxonomies."
+        },
+        {
+          "name": "recommend_clinical_tools",
+          "description": "Recommend relevant browser-private health calculators for a clinical or wellness goal."
+        },
+        {
+          "name": "calculate_health_metric",
+          "description": "Evaluate WHO Asia-Pacific clinical, anthropometric, and nutrition formulas statelessly."
+        },
+        {
+          "name": "get_clinical_methodology",
+          "description": "Retrieve formula references and clinical caveats for supported calculators."
+        },
+        {
+          "name": "get_health_quiz_methodology",
+          "description": "Inspect evidence methodology behind interactive wellness self-checks."
+        },
+        {
+          "name": "calculate_vn_salary_benefits",
+          "description": "Compute Vietnam social and health insurance contribution estimates."
+        },
+        {
+          "name": "search_healthcare_jobs",
+          "description": "Search curated healthcare career listings and clinical roles in Vietnam."
+        },
+        {
+          "name": "get_career_knowledge_graph",
+          "description": "Explore healthcare career pathways and specialty requirements."
+        }
+      ],
+      "stars": 2,
+      "official": false,
+      "verified": false,
+      "authRequired": false,
+      "license": "CC-BY-4.0",
+      "source": "community",
+      "addedAt": "2026-12-17T00:00:00Z",
+      "lastUpdated": "2026-12-17T00:00:00Z"
     },
     {
       "slug": "helena-bioinformatics-ask-helena-mcp",
