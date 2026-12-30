@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-29T14:18:00.822Z",
-  "totalCount": 800,
+  "totalCount": 801,
   "servers": [
     {
       "slug": "aws-kb-retrieval",
@@ -3199,6 +3199,50 @@
       "authRequired": false,
       "source": "glama",
       "addedAt": "2026-08-25T06:32:06.236Z"
+    },
+    {
+      "slug": "apimaster-mcp",
+      "name": "APIMaster MCP",
+      "tagline": "Generate images and videos and retrieve video tasks by ID.",
+      "description": "Connect via OAuth over HTTP or use the local Node.js connector with an API key. List available models before submitting a job. Generation consumes APIMaster credits.",
+      "author": "APIMaster",
+      "authorGithub": "apimaster-ai",
+      "repo": "https://github.com/apimaster-ai/apimaster-mcp",
+      "homepage": "https://apimaster.ai/mcp/setup",
+      "runtime": "node",
+      "transports": [
+        "http",
+        "stdio"
+      ],
+      "categories": [
+        "ai",
+        "video"
+      ],
+      "tags": [
+        "image-generation",
+        "video-generation",
+        "oauth"
+      ],
+      "install": {
+        "claudeCode": "claude mcp add --transport http --scope user apimaster https://apimaster.ai/mcp"
+      },
+      "tools": [
+        {
+          "name": "apimaster_list_models"
+        },
+        {
+          "name": "apimaster_generate_image"
+        },
+        {
+          "name": "apimaster_create_video"
+        },
+        {
+          "name": "apimaster_get_video"
+        }
+      ],
+      "authRequired": true,
+      "source": "manual",
+      "addedAt": "2026-12-30T03:24:48.000Z"
     },
     {
       "slug": "aintdevlab-aint-mcp",
