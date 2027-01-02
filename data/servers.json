@@ -1,6 +1,6 @@
 {
   "generatedAt": "2027-01-02T12:50:46.651Z",
-  "totalCount": 800,
+  "totalCount": 801,
   "servers": [
     {
       "slug": "aws-kb-retrieval",
@@ -3346,6 +3346,34 @@
       "authRequired": false,
       "source": "glama",
       "addedAt": "2026-08-25T06:32:17.266Z"
+    },
+    {
+      "slug": "altworthy",
+      "name": "Altworthy",
+      "tagline": "Find alternatives to Big Tech apps and check who owns them.",
+      "description": "Compare up to four products with dated sources for ownership, pricing and licensing. Ten lookup tools work without an account or API key. Submissions, corrections and status checks require OAuth.",
+      "author": "Scheduled B.V.",
+      "authorGithub": "robertkeus",
+      "repo": "https://github.com/robertkeus/altworthy-mcp",
+      "homepage": "https://altworthy.com/agents",
+      "runtime": "unknown",
+      "transports": [
+        "http"
+      ],
+      "categories": [
+        "search",
+        "research"
+      ],
+      "tags": [
+        "software",
+        "alternatives",
+        "ownership"
+      ],
+      "install": {
+        "claudeCode": "claude mcp add --transport http altworthy https://altworthy.com/mcp"
+      },
+      "source": "community",
+      "logo": "https://altworthy.com/icon-512.png"
     },
     {
       "slug": "amalgix-io-amalgix",
